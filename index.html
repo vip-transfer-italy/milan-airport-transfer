@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Milan Airport Transfer — Malpensa, Linate &amp; Bergamo Transfers</title>
+<meta name="description" content="Premium private transfers from Milan: Malpensa, Linate and Bergamo airports, lakes, ski resorts and cities across Italy, France, Switzerland and Austria.">
+<link rel="canonical" href="https://milanairporttransfer.com/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Milan Airport Transfer">
+<meta property="og:title" content="Milan Airport Transfer — Private Transfers in Milan">
+<meta property="og:description" content="Premium private transfers from Milan: Malpensa, Linate and Bergamo airports, lakes, ski resorts and cities across Italy, France, Switzerland and Austria.">
+<meta property="og:url" content="https://milanairporttransfer.com/">
+<meta property="og:image" content="https://milanairporttransfer.com/images/hero-banner.jpg">
+<meta property="og:image:width" content="2048">
+<meta property="og:image:height" content="768">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="96x96" href="/images/favicon-96.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/favicon-180.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#16202b">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "additionalType": "https://schema.org/TaxiService",
+  "name": "Milan Airport Transfer",
+  "description": "Premium private transfers from Milan: Malpensa, Linate and Bergamo airports, lakes, ski resorts and cities across Italy, France, Switzerland and Austria.",
+  "url": "https://milanairporttransfer.com/",
+  "logo": "https://milanairporttransfer.com/images/favicon-512.png",
+  "image": "https://milanairporttransfer.com/images/hero-banner.jpg",
+  "telephone": "+39 351 397 5476",
+  "email": "info@milanairporttransfer.com",
+  "priceRange": "€€",
+  "address": { "@type": "PostalAddress", "addressLocality": "Milano", "addressRegion": "MI", "addressCountry": "IT" },
+  "areaServed": [
+    { "@type": "City", "name": "Milan" },
+    { "@type": "Country", "name": "Italy" }
+  ],
+  "sameAs": ["https://wa.me/393513975476", "https://t.me/VipTransferIt"],
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "00:00",
+    "closes": "23:59"
+  }]
+}
+</script>
+<link rel="stylesheet" href="style.css?v=1">
+<script src="tracking.js?v=1"></script>
+</head>
+<body>
+
+<!-- ===== COOKIE BANNER ===== -->
+<div class="cookie" id="cookieBanner" hidden>
+  <p data-i18n="cookie_text">Ми використовуємо файли cookie, щоб покращити роботу сайту та аналізувати трафік. Ви можете прийняти всі cookie або відхилити необов'язкові.</p>
+  <div class="cookie__actions">
+    <button type="button" class="btn btn--ghost btn--sm" id="cookieDecline" data-i18n="cookie_decline">Відхилити</button>
+    <button type="button" class="btn btn--gold btn--sm" id="cookieAccept" data-i18n="cookie_accept">Прийняти всі</button>
+  </div>
+</div>
+
+<!-- ===== HEADER ===== -->
+<header class="header" id="header">
+  <div class="header__inner container">
+    <a href="#top" class="logo">
+      <span class="logo__mark">M</span>
+      <span class="logo__text">MILAN AIRPORT <em>TRANSFER</em></span>
+    </a>
+
+    <nav class="nav" id="mainNav">
+      <a href="#prices" data-i18n="nav_prices">Ціни</a>
+      <a href="#fleet" data-i18n="nav_fleet">Автопарк</a>
+      <a href="#catalog" data-i18n="nav_destinations">Напрямки</a>
+      <a href="#reviews" data-i18n="nav_reviews">Відгуки</a>
+      <a href="#faq" data-i18n="nav_faq">FAQ</a>
+      <div class="dropdown">
+        <button type="button" class="dropdown__toggle" data-i18n="nav_company">Компанія ▾</button>
+        <div class="dropdown__menu">
+          <a href="#about" data-i18n="nav_about">Про нас</a>
+          <a href="#" id="openTerms" data-i18n="nav_terms">Умови та правила</a>
+        </div>
+      </div>
+    </nav>
+
+    <div class="header__tools">
+      <a href="#booking" class="header__book" data-i18n="hdr_book">Бронь за хвилину</a>
+      <div class="header__clock" id="headerClock">
+        <span class="header__clock-label" data-i18n="clock_label">Мілан</span>
+        <span class="header__clock-time" id="headerClockTime">—:—</span>
+      </div>
+      <a href="https://wa.me/390000000000" target="_blank" rel="noopener" class="header__phone" id="headerPhone">+39 000 000 0000</a>
+      <a href="https://wa.me/390000000000" target="_blank" rel="noopener" class="header__wa" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51-.17-.01-.37-.01-.57-.01-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35M12.05 21.9h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26C2.17 6.6 6.6 2.16 12.06 2.16c2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88M20.46 3.6A11.82 11.82 0 0 0 12.06 0C5.5 0 .17 5.33.17 11.89c0 2.1.55 4.14 1.59 5.95L0 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.42-8.3" /></svg>
+      </a>
+      <a href="https://t.me/VipTransferIt" target="_blank" rel="noopener" class="header__tg" aria-label="Telegram" data-telegram-link>
+        <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M11.944 0A12 12 0 000 12a12 12 0 0012 12 12 12 0 0012-12A12 12 0 0012 0a12 12 0 00-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 01.171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+      </a>
+
+      <div class="switch" id="langSwitch">
+        <button type="button" class="switch__toggle" id="langToggle">EN <i>▾</i></button>
+        <ul class="switch__menu" id="langMenu">
+          <li><button type="button" data-lang="it">IT</button></li>
+          <li><button type="button" data-lang="en" class="is-active">EN</button></li>
+          <li><button type="button" data-lang="uk">UA</button></li>
+          <li><button type="button" data-lang="ru">RU</button></li>
+        </ul>
+      </div>
+
+      <button type="button" class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+
+  <!-- mobile nav -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#calc" data-i18n="calc_title">Розрахувати вартість</a>
+    <a href="#prices" data-i18n="nav_prices">Ціни</a>
+    <a href="#fleet" data-i18n="nav_fleet">Автопарк</a>
+    <a href="#services" data-i18n="nav_services">Послуги</a>
+    <a href="#catalog" data-i18n="nav_destinations">Напрямки</a>
+    <a href="#reviews" data-i18n="nav_reviews">Відгуки</a>
+    <a href="#faq" data-i18n="nav_faq">FAQ</a>
+    <a href="#booking" data-i18n="nav_booking">Бронювання</a>
+    <a href="#about" data-i18n="nav_about">Про нас</a>
+    <a href="#" id="openTermsMobile" data-i18n="nav_terms">Умови та правила</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero__bg"></div>
+    <div class="hero__overlay"></div>
+    <div class="hero__content container">
+      <h1 class="hero__title reveal">Milan Airport<br>Transfer</h1>
+      <p class="hero__subtitle reveal" data-i18n="hero_subtitle2">Приватні трансфери з аеропортів Мальпенса, Лінате й Бергамо до будь-якої адреси в Мілані, на озера та по всій Італії.</p>
+      <a href="#calc" class="btn btn--light hero__cta reveal" data-i18n="hero_cta">Забронювати поїздку</a>
+    </div>
+  </section>
+
+  <!-- ===== CALCULATOR ===== -->
+  <section class="section calc" id="calc">
+    <div class="container searchcard-wrap">
+      <form class="searchcard reveal" id="searchForm" novalidate>
+      <h2 class="searchcard__title" data-i18n="calc_title">Розрахувати вартість</h2>
+      <p class="searchcard__lead" data-i18n="calc_lead">Вкажіть звідки й куди їдете — покажемо ціни на всі класи авто.</p>
+
+      <div class="searchcard__swapgroup">
+        <div class="searchcard__row autocomplete">
+          <span class="searchcard__icon">📍</span>
+          <input type="text" id="fromInput" autocomplete="off" autocapitalize="off" spellcheck="false" data-i18n-placeholder="f_from_ph" placeholder="Звідки (напр. Мілан)">
+          <ul class="autocomplete__list" id="fromList"></ul>
+        </div>
+        <div class="searchcard__row autocomplete searchcard__row--bordered">
+          <span class="searchcard__icon">📍</span>
+          <input type="text" id="toInput" autocomplete="off" autocapitalize="off" spellcheck="false" data-i18n-placeholder="f_to_ph" placeholder="Куди (напр. Мальпенса)">
+          <ul class="autocomplete__list" id="toList"></ul>
+        </div>
+        <button type="button" class="swap-btn" id="swapBtn" aria-label="Swap">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7h12M8 7l4-4M8 7l4 4"/><path d="M16 17H4m12 0l-4 4m4-4l-4-4"/></svg>
+        </button>
+      </div>
+
+      <div class="searchcard__row searchcard__row--bordered">
+        <span class="searchcard__icon">📅</span>
+        <input type="datetime-local" id="dateInput">
+      </div>
+
+      <div class="searchcard__counters">
+        <button type="button" class="counter-trigger" id="paxTrigger" data-open="pax">
+          <span class="searchcard__icon">👤</span> <span id="paxDisplay">2</span> <i>▾</i>
+        </button>
+        <span class="searchcard__divider"></span>
+        <button type="button" class="counter-trigger" id="bagsTrigger" data-open="bags">
+          <span class="searchcard__icon">🧳</span> <span id="bagsDisplay">2</span> <i>▾</i>
+        </button>
+
+        <div class="counter-popover" id="counterPopover" hidden>
+          <div class="counter-popover__row">
+            <span data-i18n="f_pax">Пасажири</span>
+            <div class="counter" data-counter="pax" data-min="1" data-max="16" data-value="2">
+              <button type="button" class="counter__btn" data-step="-1" aria-label="minus">−</button>
+              <span class="counter__value">2</span>
+              <button type="button" class="counter__btn" data-step="1" aria-label="plus">+</button>
+            </div>
+          </div>
+          <div class="counter-popover__row">
+            <span data-i18n="f_bags">Багаж</span>
+            <div class="counter" data-counter="bags" data-min="0" data-max="16" data-value="2">
+              <button type="button" class="counter__btn" data-step="-1" aria-label="minus">−</button>
+              <span class="counter__value">2</span>
+              <button type="button" class="counter__btn" data-step="1" aria-label="plus">+</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <button type="submit" class="btn btn--gold searchcard__submit" data-i18n="f_submit">Дізнатися ціни</button>
+      <a href="https://wa.me/390000000000" target="_blank" rel="noopener" class="btn btn--outline searchcard__contact">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51-.17-.01-.37-.01-.57-.01-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35M12.05 21.9h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26C2.17 6.6 6.6 2.16 12.06 2.16c2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88M20.46 3.6A11.82 11.82 0 0 0 12.06 0C5.5 0 .17 5.33.17 11.89c0 2.1.55 4.14 1.59 5.95L0 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.42-8.3" /></svg>
+        <span data-i18n="contact_manager">Зв'язатися з менеджером</span>
+      </a>
+    </form>
+    </div>
+  </section>
+
+  <!-- ===== SEARCH RESULTS ===== -->
+  <section class="section results" id="results" hidden>
+    <div class="container">
+      <p class="section__eyebrow reveal" data-i18n="results_eyebrow">Ваш маршрут</p>
+      <h2 class="section__title reveal" id="resultsRoute">Milano → —</h2>
+      <p class="results__distance reveal" id="resultsDistance"></p>
+      <p class="results__note reveal" data-i18n="results_note">Ціни вказані орієнтовно та залежать від обраного класу авто. Точну вартість менеджер підтвердить після бронювання.</p>
+      <div class="results__grid" id="resultsGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== WELCOME ===== -->
+  <section class="section welcome" id="about">
+    <div class="container welcome__inner">
+      <h2 class="section__title reveal" data-i18n="welcome_title">Ласкаво просимо</h2>
+      <div class="welcome__media reveal"><img src="images/destinations/como.jpg" alt="Lake Como" loading="lazy"></div>
+      <p class="welcome__lead reveal" data-i18n="welcome_lead">Milan Airport Transfer — приватні трансфери з водієм з аеропортів Мілана та по всій Північній Італії.</p>
+      <p class="welcome__text reveal" data-i18n="welcome_text1">Охайні сучасні авто, пунктуальні водії та фіксована ціна, яку ви знаєте ще до поїздки. Водій зустріне вас у залі прильоту з табличкою, допоможе з багажем і довезе просто до дверей готелю.</p>
+      <p class="welcome__text reveal" data-i18n="welcome_text2">Возимо з Мальпенси, Лінате та Бергамо (Оріо-аль-Серіо) до Мілана, на озера Комо, Маджоре та Гарда, в аутлети Серравалле та FoxTown, а також у Швейцарію, Францію та Австрію.</p>
+    </div>
+  </section>
+
+  <!-- ===== HIGHLIGHTS ===== -->
+  <section class="section highlights">
+    <div class="container">
+      <ul class="hl__grid">
+        <li class="hl reveal"><span class="hl__big">24/7</span><p data-i18n="hl1">на зв'язку у WhatsApp</p></li>
+        <li class="hl reveal"><span class="hl__big">3</span><p data-i18n="hl2">аеропорти Мілана</p></li>
+        <li class="hl reveal"><span class="hl__big" data-i18n="hl3_big">Фікс</span><p data-i18n="hl3">ціна без доплат</p></li>
+        <li class="hl reveal"><span class="hl__big">6</span><p data-i18n="hl4">класів авто — від седана до мікроавтобуса</p></li>
+        <li class="hl hl--wide reveal"><span class="hl__big">EN · IT · UA · RU</span><p data-i18n="hl5">спілкуємося вашою мовою</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== FLEET ===== -->
+  <section class="section fleet" id="fleet">
+    <div class="container">
+      <p class="section__eyebrow reveal" data-i18n="fleet_eyebrow">Автопарк</p>
+      <h2 class="section__title reveal" data-i18n="fleet_title">Оберіть клас авто</h2>
+      <div class="fleet__grid" id="fleetGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== PRICES ===== -->
+  <section class="section prices" id="prices">
+    <div class="container">
+      <h2 class="section__title reveal" data-i18n="prices_title">Ціни</h2>
+      <div class="ptabs" id="priceTabs"></div>
+      <div class="ptable-wrap reveal"><table class="ptable" id="priceTable"></table></div>
+      <p class="prices__note reveal" data-i18n="prices_note">Ціни за авто, а не за пасажира, в одну сторону. Для інших напрямків скористайтеся калькулятором або напишіть нам у WhatsApp.</p>
+    </div>
+  </section>
+
+  <!-- ===== POPULAR DESTINATIONS ===== -->
+  <section class="section destinations">
+    <div class="container">
+      <p class="section__eyebrow reveal" data-i18n="dest_eyebrow">Напрямки з Мілана</p>
+      <h2 class="section__title reveal" data-i18n="dest_title">Популярні маршрути</h2>
+      <div class="dest__grid" id="destGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== DESTINATION CATALOG ===== -->
+  <section class="section catalog" id="catalog">
+    <div class="container">
+      <p class="section__eyebrow reveal" data-i18n="catalog_eyebrow">Повний каталог</p>
+      <h2 class="section__title reveal" data-i18n="catalog_title">Куди ще ми їдемо</h2>
+
+      <div class="tabs" id="catalogTabs">
+        <button type="button" class="tabs__btn is-active" data-tab="italy" data-i18n="tab_italy">Італія</button>
+        <button type="button" class="tabs__btn" data-tab="other" data-i18n="tab_other">Також їздимо в інші країни</button>
+      </div>
+
+      <div class="catalog__panels" id="catalogPanels"></div>
+
+      <p class="catalog__any reveal">
+        <span data-i18n="catalog_notfound">Не знайшли свій напрямок?</span>
+        <button type="button" class="link-btn" id="openContactFromCatalog" data-i18n="catalog_contact">Зв'яжіться з нами</button>
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="section services" id="services">
+    <div class="container">
+      <p class="section__eyebrow reveal" data-i18n="services_eyebrow">Наші послуги</p>
+      <h2 class="section__title reveal" data-i18n="services_title">Що ми пропонуємо</h2>
+      <div class="services__grid">
+        <div class="service reveal">
+          <div class="service__icon">✈️</div>
+          <h3 data-i18n="svc1_title">Трансфер з аеропорту</h3>
+          <p data-i18n="svc1_text">Мальпенса, Лінате, Бергамо — зустріч у залі прильоту та доставка до адреси й назад.</p>
+        </div>
+        <div class="service reveal">
+          <div class="service__icon">👥</div>
+          <h3 data-i18n="svc2_title">Груповий трансфер</h3>
+          <p data-i18n="svc2_text">Авто на 7–50 місць для екскурсій, гастротурів і корпоративних поїздок.</p>
+        </div>
+        <div class="service reveal">
+          <div class="service__icon">🚉</div>
+          <h3 data-i18n="svc5_title">Трансфер до вокзалу</h3>
+          <p data-i18n="svc5_text">Вчасна подача авто до відправлення потяга, допомога з багажем.</p>
+        </div>
+        <div class="service reveal">
+          <div class="service__icon">💼</div>
+          <h3 data-i18n="svc6_title">Погодинна оренда з водієм</h3>
+          <p data-i18n="svc6_text">Бізнес-поїздки, зустрічі, шопінг-тури — авто з водієм на весь день за погодинним тарифом.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== REVIEWS ===== -->
+  <section class="section reviews" id="reviews">
+    <div class="container">
+      <p class="section__eyebrow reveal" data-i18n="reviews_eyebrow">Відгуки</p>
+      <h2 class="section__title reveal" data-i18n="reviews_title">Що кажуть наші клієнти</h2>
+      <p class="reviews__empty reveal" id="reviewsEmpty" data-i18n="rv_empty" hidden>Тут будуть відгуки наших клієнтів. Їздили з нами? Поділіться враженнями — це займе хвилину.</p>
+      <div class="reviews__carousel reveal" id="reviewsCarousel">
+        <div class="reviews__track" id="reviewsTrack"></div>
+      </div>
+      <div class="reviews__dots" id="reviewsDots"></div>
+      <div class="reviews__cta reveal">
+        <button type="button" class="btn btn--gold" id="openReview" data-i18n="rv_open">Написати відгук</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="section faq" id="faq">
+    <div class="container">
+      <p class="section__eyebrow reveal" data-i18n="faq_eyebrow">FAQ</p>
+      <h2 class="section__title reveal" data-i18n="faq_title">Корисно знати</h2>
+      <div class="faq__list" id="faqList"></div>
+    </div>
+  </section>
+
+
+  <!-- ===== BOOKING ===== -->
+  <section class="section booking" id="booking">
+    <div class="container booking__inner">
+      <div class="quickbook reveal">
+        <h2 class="quickbook__title" data-i18n="qb_title">Швидке бронювання</h2>
+        <p data-i18n="qb_text">Потрібна поїздка в останню хвилину? Напишіть нам у WhatsApp — підтвердимо авто й ціну за кілька хвилин.</p>
+        <a href="https://wa.me/390000000000" target="_blank" rel="noopener" class="ulink quickbook__wa"><svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.610-.92-2.21-.24-.58-.49-.5-.67-.51-.17-.01-.37-.01-.57-.01-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.880 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35M12.05 21.9h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26C2.17 6.6 6.6 2.16 12.06 2.16c2.64 0 5.12 1.03 6.990 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88M20.46 3.6A11.82 11.82 0 0 0 12.06 0C5.5 0 .17 5.33.17 11.89c0 2.1.55 4.14 1.59 5.95L0 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.42-8.3"/></svg><span data-i18n="qb_btn">Забронювати у WhatsApp</span></a>
+      </div>
+
+      <form class="bform reveal" id="bookForm" novalidate>
+        <h2 class="bform__title" data-i18n="bf_title">Бронювання поїздки</h2>
+        <h3 class="bform__sub" data-i18n="bf_trip">Деталі поїздки</h3>
+        <div class="bform__row2">
+          <label class="bf"><span data-i18n="bf_date">Дата поїздки</span><input type="date" id="bfDate"></label>
+          <label class="bf"><span data-i18n="bf_time">Час поїздки</span><input type="time" id="bfTime"></label>
+        </div>
+        <label class="bf"><span data-i18n="bf_from">Звідки</span><input type="text" id="bfFrom" data-i18n-placeholder="bf_from_ph" placeholder="Мілан, адреса або готель"></label>
+        <label class="bf"><span data-i18n="bf_to">Куди</span><input type="text" id="bfTo" data-i18n-placeholder="bf_to_ph" placeholder="Аеропорт Мальпенса"></label>
+        <label class="bf"><span data-i18n="bf_flight">Номер рейсу (якщо є)</span><input type="text" id="bfFlight" placeholder="FR 1234"></label>
+        <div class="bform__row2">
+          <label class="bf"><span data-i18n="f_pax">Пасажири</span><input type="number" id="bfPax" min="1" max="16" value="2" inputmode="numeric"></label>
+          <label class="bf"><span data-i18n="f_bags">Багаж</span><input type="number" id="bfBags" min="0" max="20" value="2" inputmode="numeric"></label>
+        </div>
+        <fieldset class="bf bf--checks">
+          <legend data-i18n="bf_extra">Додаткові побажання</legend>
+          <label class="chk"><input type="checkbox" id="bfSeat"><span data-i18n="bf_seat">Дитяче крісло (вкажіть вік дитини в коментарі)</span></label>
+          <label class="chk"><input type="checkbox" id="bfPet"><span data-i18n="bf_pet">Поїздка з твариною (вкажіть розмір)</span></label>
+        </fieldset>
+        <label class="bf"><span data-i18n="bf_car">Автомобіль</span><select id="bfCar"></select></label>
+        <label class="bf"><span data-i18n="bf_comment">Додаткова інформація</span><textarea id="bfComment" rows="2" data-i18n-placeholder="bf_comment_ph" placeholder="Мені потрібно…"></textarea></label>
+        <h3 class="bform__sub" data-i18n="bf_contact">Контактні дані</h3>
+        <label class="bf"><span data-i18n="bf_name">Ім'я та прізвище</span><input type="text" id="bfName" autocomplete="name"></label>
+        <label class="bf"><span data-i18n="m_phone">Телефон / WhatsApp</span><input type="tel" id="bfPhone" autocomplete="tel" placeholder="+39 ..."></label>
+        <p class="form__error" id="bfError" hidden data-i18n="bf_error">Будь ласка, вкажіть дату, звідки й куди, ім'я та телефон.</p>
+        <a href="https://wa.me/390000000000" target="_blank" rel="noopener" class="btn btn--dark bform__submit" id="bfSend"><svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.610-.92-2.21-.24-.58-.49-.5-.67-.51-.17-.01-.37-.01-.57-.01-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.880 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35M12.05 21.9h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26C2.17 6.6 6.6 2.16 12.06 2.16c2.64 0 5.12 1.03 6.990 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88M20.46 3.6A11.82 11.82 0 0 0 12.06 0C5.5 0 .17 5.33.17 11.89c0 2.1.55 4.14 1.59 5.95L0 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.42-8.3"/></svg><span data-i18n="bf_send">Замовити поїздку</span></a>
+        <p class="rv-hint" data-i18n="bf_hint">Заявка відкриється у WhatsApp уже заповненою — просто натисніть «Надіслати».</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== FLOATING MESSENGER BUTTONS ===== -->
+<div class="fab-group">
+  <a href="https://wa.me/390000000000" target="_blank" rel="noopener" class="fab fab--wa" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" width="26" height="26"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51-.17-.01-.37-.01-.57-.01-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35M12.05 21.9h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26C2.17 6.6 6.6 2.16 12.06 2.16c2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88M20.46 3.6A11.82 11.82 0 0 0 12.06 0C5.5 0 .17 5.33.17 11.89c0 2.1.55 4.14 1.59 5.95L0 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.42-8.3" /></svg>
+  </a>
+  <a href="https://t.me/VipTransferIt" target="_blank" rel="noopener" class="fab fab--tg" aria-label="Telegram" data-telegram-link>
+    <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24"><path d="M11.944 0A12 12 0 000 12a12 12 0 0012 12 12 12 0 0012-12A12 12 0 0012 0a12 12 0 00-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 01.171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+  </a>
+</div>
+
+<!-- ===== BOOKING MODAL ===== -->
+<div class="modal" id="bookingModal" hidden>
+  <div class="modal__backdrop" id="modalBackdrop"></div>
+  <div class="modal__box">
+    <button type="button" class="modal__close" id="modalClose" aria-label="Close">✕</button>
+    <h3 class="modal__title" data-i18n="modal_title">Забронювати трансфер</h3>
+    <p class="modal__route" id="modalRoute"></p>
+    <form class="modal__form" id="modalForm" novalidate>
+      <div class="field">
+        <label for="mName" data-i18n="m_name">Ваше ім'я</label>
+        <input type="text" id="mName" required>
+      </div>
+      <div class="field">
+        <label for="mPhone" data-i18n="m_phone">Телефон / WhatsApp</label>
+        <input type="tel" id="mPhone" required data-i18n-placeholder="m_phone_ph" placeholder="+39 ...">
+      </div>
+      <div class="field field--wide">
+        <label for="mDate" data-i18n="f_date">Дата і час</label>
+        <input type="datetime-local" id="mDate">
+      </div>
+      <div class="field field--wide">
+        <label for="mComment" data-i18n="m_comment">Коментар (необов'язково)</label>
+        <textarea id="mComment" rows="3" data-i18n-placeholder="m_comment_ph" placeholder="Номер рейсу, дитяче крісло тощо"></textarea>
+      </div>
+      <p class="form__error" id="modalError" hidden data-i18n="m_error">Будь ласка, заповніть ім'я та телефон коректно.</p>
+      <a href="https://wa.me/390000000000" target="_blank" rel="noopener" class="btn btn--wa modal__submit" id="modalWaBtn">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51-.17-.01-.37-.01-.57-.01-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35M12.05 21.9h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26C2.17 6.6 6.6 2.16 12.06 2.16c2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88M20.46 3.6A11.82 11.82 0 0 0 12.06 0C5.5 0 .17 5.33.17 11.89c0 2.1.55 4.14 1.59 5.95L0 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.42-8.3" /></svg>
+        <span data-i18n="m_whatsapp">Продовжити у WhatsApp</span>
+      </a>
+      <div class="form__success" id="modalSuccess" hidden>
+        <div class="form__success-icon">✓</div>
+        <p data-i18n="m_success">Дякуємо за заявку! Ми зв'яжемося з вами найближчим часом.</p>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- ===== REVIEW MODAL ===== -->
+<div class="modal" id="reviewModal" hidden>
+  <div class="modal__backdrop" id="reviewBackdrop"></div>
+  <div class="modal__box">
+    <button type="button" class="modal__close" id="reviewClose" aria-label="Close">✕</button>
+    <h3 class="modal__title" data-i18n="rv_title">Ваш відгук</h3>
+    <p class="modal__route" data-i18n="rv_note">Розкажіть, як пройшла поїздка. Ми опублікуємо ваш відгук на сайті.</p>
+    <form class="modal__form" id="reviewForm" novalidate>
+      <div class="field field--wide">
+        <div class="rv-stars" id="rvStars" role="radiogroup" aria-label="Rating">
+          <button type="button" data-v="1" class="is-on" aria-label="1">★</button><button type="button" data-v="2" class="is-on" aria-label="2">★</button><button type="button" data-v="3" class="is-on" aria-label="3">★</button><button type="button" data-v="4" class="is-on" aria-label="4">★</button><button type="button" data-v="5" class="is-on" aria-label="5">★</button>
+        </div>
+      </div>
+      <div class="field">
+        <label for="rvName" data-i18n="m_name">Ваше ім'я</label>
+        <input type="text" id="rvName" required>
+      </div>
+      <div class="field">
+        <label for="rvRoute" data-i18n="rv_route">Маршрут (необов'язково)</label>
+        <input type="text" id="rvRoute" data-i18n-placeholder="rv_route_ph" placeholder="Мальпенса → Мілан">
+      </div>
+      <div class="field field--wide">
+        <label for="rvText" data-i18n="rv_text">Ваш відгук</label>
+        <textarea id="rvText" rows="4" required data-i18n-placeholder="rv_text_ph" placeholder="Як пройшла поїздка?"></textarea>
+      </div>
+      <p class="form__error" id="rvError" hidden data-i18n="rv_error">Будь ласка, вкажіть ім'я та напишіть кілька слів.</p>
+      <a href="https://wa.me/393513975476" target="_blank" rel="noopener" class="btn btn--wa modal__submit" id="rvSend">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51-.17-.01-.37-.01-.57-.01-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35M12.05 21.9h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26C2.17 6.6 6.6 2.16 12.06 2.16c2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88M20.46 3.6A11.82 11.82 0 0 0 12.06 0C5.5 0 .17 5.33.17 11.89c0 2.1.55 4.14 1.59 5.95L0 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.42-8.3" /></svg>
+        <span data-i18n="rv_send">Надіслати відгук</span>
+      </a>
+      <p class="rv-hint" data-i18n="rv_hint">Відгук відкриється у WhatsApp уже готовим — просто натисніть «Надіслати».</p>
+      <div class="form__success" id="rvSuccess" hidden>
+        <div class="form__success-icon">★</div>
+        <p data-i18n="rv_success2">Дякуємо за відгук! Будемо вдячні, якщо ви також залишите його в Google:</p>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- ===== TERMS MODAL ===== -->
+<div class="modal" id="termsModal" hidden>
+  <div class="modal__backdrop" id="termsBackdrop"></div>
+  <div class="modal__box modal__box--wide">
+    <button type="button" class="modal__close" id="termsClose" aria-label="Close">✕</button>
+    <h3 class="modal__title" data-i18n="terms_title">Умови та правила</h3>
+    <div class="modal__scroll" id="termsBody"></div>
+  </div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer" id="contacts">
+  <div class="container footer__grid">
+    <div class="footer__brand">
+      <a href="#top" class="logo">
+        <span class="logo__mark">M</span>
+        <span class="logo__text">MILAN AIRPORT <em>TRANSFER</em></span>
+      </a>
+      <p data-i18n="footer_tag">Преміальні приватні трансфери по Мілану, Італії та Європі.</p>
+      <div class="footer__social">
+        <a href="https://wa.me/390000000000" target="_blank" rel="noopener" aria-label="WhatsApp">WA</a>
+        <a href="https://t.me/VipTransferIt" target="_blank" rel="noopener" aria-label="Telegram" data-telegram-link>TG</a>
+      </div>
+    </div>
+    <div class="footer__col">
+      <h4 data-i18n="footer_contacts">Контакти</h4>
+      <a href="tel:+390000000000" class="footer__link" id="footerPhone">+39 000 000 0000</a>
+      <a href="mailto:info@milanairporttransfer.com" class="footer__link" id="footerEmail">info@milanairporttransfer.com</a>
+      <a href="https://wa.me/390000000000" target="_blank" rel="noopener" class="footer__link">WhatsApp</a>
+      <a href="https://t.me/VipTransferIt" target="_blank" rel="noopener" class="footer__link" data-telegram-link>Telegram</a>
+    </div>
+    <div class="footer__col">
+      <h4 data-i18n="footer_menu">Меню</h4>
+      <a href="#prices" data-i18n="nav_prices">Ціни</a>
+      <a href="#fleet" data-i18n="nav_fleet">Автопарк</a>
+      <a href="#catalog" data-i18n="nav_destinations">Напрямки</a>
+      <a href="#booking" data-i18n="nav_booking">Бронювання</a>
+      <a href="#reviews" data-i18n="nav_reviews">Відгуки</a>
+    </div>
+    <div class="footer__col">
+      <h4>Popular routes</h4>
+      <a href="/malpensa-airport-to-milan/">Malpensa → Milan</a>
+      <a href="/linate-airport-to-milan/">Linate → Milan</a>
+      <a href="/bergamo-airport-to-milan/">Bergamo Airport → Milan</a>
+      <a href="/malpensa-airport-to-lake-como/">Malpensa → Lake Como</a>
+      <a href="/milan-to-lake-como/">Milan → Lake Como</a>
+      <a href="/routes/">All routes →</a>
+    </div>
+    <div class="footer__col">
+      <h4 data-i18n="footer_company">Компанія</h4>
+      <a href="#about" data-i18n="nav_about">Про нас</a>
+      <a href="#" id="footerTermsLink" data-i18n="nav_terms">Умови та правила</a>
+    </div>
+  </div>
+  <div class="footer__bottom container">
+    <p>© <span id="year"></span> Milan Airport Transfer. <span data-i18n="footer_rights">Усі права захищено.</span></p>
+    <p class="footer__fx" data-i18n="footer_fx">Курси валют наведені орієнтовно та можуть відрізнятися від банківських.</p>
+  </div>
+</footer>
+
+<script src="script.js?v=1"></script>
+</body>
+</html>
