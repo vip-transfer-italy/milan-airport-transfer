@@ -53,7 +53,7 @@
   }]
 }
 </script>
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 <script src="tracking.js?v=1"></script>
 </head>
 <body>
@@ -253,7 +253,7 @@
   <section class="section fleet" id="fleet">
     <div class="container">
       <p class="section__eyebrow reveal" data-i18n="fleet_eyebrow">Автопарк</p>
-      <h2 class="section__title reveal" data-i18n="fleet_title">Оберіть клас авто</h2>
+      <h2 class="section__title reveal" data-i18n="mfl_title">Наші автомобілі</h2>
       <div class="fleet__grid" id="fleetGrid"></div>
     </div>
   </section>
@@ -272,7 +272,7 @@
   <section class="section destinations">
     <div class="container">
       <p class="section__eyebrow reveal" data-i18n="dest_eyebrow">Напрямки з Мілана</p>
-      <h2 class="section__title reveal" data-i18n="dest_title">Популярні маршрути</h2>
+      <h2 class="section__title reveal" data-i18n="md_title">Куди возимо найчастіше</h2>
       <div class="dest__grid" id="destGrid"></div>
     </div>
   </section>
@@ -281,7 +281,7 @@
   <section class="section catalog" id="catalog">
     <div class="container">
       <p class="section__eyebrow reveal" data-i18n="catalog_eyebrow">Повний каталог</p>
-      <h2 class="section__title reveal" data-i18n="catalog_title">Куди ще ми їдемо</h2>
+      <h2 class="section__title reveal" data-i18n="mc_title">Усі напрямки та ціни</h2>
 
       <div class="tabs" id="catalogTabs">
         <button type="button" class="tabs__btn is-active" data-tab="italy" data-i18n="tab_italy">Італія</button>
@@ -300,30 +300,14 @@
   <!-- ===== SERVICES ===== -->
   <section class="section services" id="services">
     <div class="container">
-      <p class="section__eyebrow reveal" data-i18n="services_eyebrow">Наші послуги</p>
-      <h2 class="section__title reveal" data-i18n="services_title">Що ми пропонуємо</h2>
-      <div class="services__grid">
-        <div class="service reveal">
-          <div class="service__icon">✈️</div>
-          <h3 data-i18n="svc1_title">Трансфер з аеропорту</h3>
-          <p data-i18n="svc1_text">Мальпенса, Лінате, Бергамо — зустріч у залі прильоту та доставка до адреси й назад.</p>
-        </div>
-        <div class="service reveal">
-          <div class="service__icon">👥</div>
-          <h3 data-i18n="svc2_title">Груповий трансфер</h3>
-          <p data-i18n="svc2_text">Авто на 7–50 місць для екскурсій, гастротурів і корпоративних поїздок.</p>
-        </div>
-        <div class="service reveal">
-          <div class="service__icon">🚉</div>
-          <h3 data-i18n="svc5_title">Трансфер до вокзалу</h3>
-          <p data-i18n="svc5_text">Вчасна подача авто до відправлення потяга, допомога з багажем.</p>
-        </div>
-        <div class="service reveal">
-          <div class="service__icon">💼</div>
-          <h3 data-i18n="svc6_title">Погодинна оренда з водієм</h3>
-          <p data-i18n="svc6_text">Бізнес-поїздки, зустрічі, шопінг-тури — авто з водієм на весь день за погодинним тарифом.</p>
-        </div>
-      </div>
+      <p class="section__eyebrow reveal" data-i18n="ms_eyebrow">Чим можемо допомогти</p>
+      <h2 class="section__title reveal" data-i18n="ms_title">Послуги</h2>
+      <ol class="svc-list">
+        <li class="svc reveal"><h3 data-i18n="ms1_t">Зустріч в аеропорту</h3><p data-i18n="ms1_p">Мальпенса, Лінате, Оріо-аль-Серіо: водій чекає в залі прильоту з табличкою і везе просто до вашої адреси.</p></li>
+        <li class="svc reveal"><h3 data-i18n="ms2_t">Поїздки на озера</h3><p data-i18n="ms2_p">Комо, Белладжо, Стреза, Гарда — прямо з літака до готелю на березі, без пересадок на потяги й пороми.</p></li>
+        <li class="svc reveal"><h3 data-i18n="ms3_t">Шопінг в аутлетах</h3><p data-i18n="ms3_p">Серравалле, FoxTown, Fidenza Village: відвеземо зранку й заберемо з покупками, коли скажете.</p></li>
+        <li class="svc reveal"><h3 data-i18n="ms4_t">Водій на день</h3><p data-i18n="ms4_p">Ділові зустрічі, весілля чи екскурсії по Мілану — авто з водієм за погодинним тарифом.</p></li>
+      </ol>
     </div>
   </section>
 
@@ -331,7 +315,7 @@
   <section class="section reviews" id="reviews">
     <div class="container">
       <p class="section__eyebrow reveal" data-i18n="reviews_eyebrow">Відгуки</p>
-      <h2 class="section__title reveal" data-i18n="reviews_title">Що кажуть наші клієнти</h2>
+      <h2 class="section__title reveal" data-i18n="mr_title">Відгуки клієнтів</h2>
       <p class="reviews__empty reveal" id="reviewsEmpty" data-i18n="rv_empty" hidden>Тут будуть відгуки наших клієнтів. Їздили з нами? Поділіться враженнями — це займе хвилину.</p>
       <div class="reviews__carousel reveal" id="reviewsCarousel">
         <div class="reviews__track" id="reviewsTrack"></div>
@@ -347,7 +331,7 @@
   <section class="section faq" id="faq">
     <div class="container">
       <p class="section__eyebrow reveal" data-i18n="faq_eyebrow">FAQ</p>
-      <h2 class="section__title reveal" data-i18n="faq_title">Корисно знати</h2>
+      <h2 class="section__title reveal" data-i18n="mf_title">Питання й відповіді</h2>
       <div class="faq__list" id="faqList"></div>
     </div>
   </section>
@@ -520,16 +504,7 @@
       <a href="#booking" data-i18n="nav_booking">Бронювання</a>
       <a href="#reviews" data-i18n="nav_reviews">Відгуки</a>
     </div>
-    <div class="footer__col">
-      <h4>Popular routes</h4>
-      <a href="malpensa-airport-to-milan/">Malpensa → Milan</a>
-      <a href="linate-airport-to-milan/">Linate → Milan</a>
-      <a href="bergamo-airport-to-milan/">Bergamo Airport → Milan</a>
-      <a href="malpensa-airport-to-lake-como/">Malpensa → Lake Como</a>
-      <a href="milan-to-lake-como/">Milan → Lake Como</a>
-      <a href="routes/">All routes →</a>
-    </div>
-    <div class="footer__col">
+        <div class="footer__col">
       <h4 data-i18n="footer_company">Компанія</h4>
       <a href="#about" data-i18n="nav_about">Про нас</a>
       <a href="#" id="footerTermsLink" data-i18n="nav_terms">Умови та правила</a>
@@ -541,6 +516,6 @@
   </div>
 </footer>
 
-<script src="script.js?v=1"></script>
+<script src="script.js?v=2"></script>
 </body>
 </html>

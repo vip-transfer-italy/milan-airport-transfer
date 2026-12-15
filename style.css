@@ -689,3 +689,55 @@ strong,b{font-weight:500}
 .header__phone{white-space:nowrap}
 @media (max-width:1280px){ .header__phone{display:none} }
 @media (min-width:900px){ .hero__content{margin:0 auto} }
+
+/* =========================================================================
+   v3 — layouts that differ from the sister sites
+   ========================================================================= */
+/* calculator: green panel with a gold top rule, fields on a light card */
+.calc{background:var(--ink);padding:64px 0}
+.calc .searchcard{background:#fff;border-top:4px solid var(--gold-light);padding:34px 30px}
+.calc .searchcard__title{color:var(--ink)}
+.calc .searchcard__swapgroup,.calc .searchcard__row--bordered{border-radius:0}
+.calc .counter-trigger{border-radius:0}
+.calc .searchcard__counters{border-radius:0}
+.calc .searchcard-wrap{max-width:760px}
+
+/* destinations: a ruled list with a small square photo, not photo tiles */
+.dest__grid{display:grid !important;grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:0 48px !important}
+.dest-row{min-height:0 !important;height:auto !important;padding:16px 0 !important;background:none !important;color:var(--text) !important;
+  display:flex !important;flex-direction:row !important;align-items:center !important;gap:18px;border-bottom:1px solid var(--border);border-radius:0 !important;filter:none !important}
+.dest-row::before,.dest-row::after{display:none !important}
+.dest-row:hover{transform:none !important}
+.dest-row__img{width:72px;height:72px;object-fit:cover;flex-shrink:0;border-radius:50%}
+.dest-row__body{flex:1;min-width:0}
+.dest-row .dest-card__name{font-family:var(--ff-head);font-size:20px !important;color:var(--ink);text-shadow:none !important;line-height:1.2}
+.dest-row .dest-card__price{color:var(--gold-dark);font-weight:500;margin-top:4px;text-shadow:none !important}
+.dest-row .dest-card__btn{position:static !important;opacity:1 !important;transform:none !important;width:44px;height:44px;border-radius:50% !important;
+  border:1px solid var(--ink) !important;background:transparent !important;color:var(--ink) !important;font-size:18px !important;padding:0 !important;flex-shrink:0}
+.dest-row:hover .dest-card__btn{background:var(--ink) !important;color:#fff !important}
+
+/* catalog: menu-style price list with dotted leaders */
+.catalog{background:var(--paper-soft)}
+.catalog .chip{display:flex !important;width:100%;justify-content:space-between;gap:10px;border:none !important;background:none !important;
+  padding:9px 0 !important;font-size:16px;font-weight:400;color:var(--text);border-bottom:1px dotted #b9b09a !important;text-align:left}
+.catalog .chip small{color:var(--gold-dark);font-weight:500;white-space:nowrap;font-size:15px}
+.catalog .chip:hover{color:var(--gold-dark)}
+.catalog__group > div,.catalog [class*="chips"]{display:grid !important;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0 36px}
+
+/* services: numbered editorial list on the dark band */
+.services{background:var(--ink) !important;color:#fff}
+.services .section__eyebrow{color:var(--gold-light)}
+.services .section__title{color:#fff}
+.svc-list{list-style:none;counter-reset:svc;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px}
+.svc{counter-increment:svc;display:grid;grid-template-columns:64px 1fr;column-gap:16px;padding:26px 0;border-top:1px solid rgba(220,195,140,.35)}
+.svc::before{content:counter(svc,decimal-leading-zero);grid-row:span 2;font-family:var(--ff-head);font-size:40px;line-height:1;color:var(--gold-light)}
+.svc h3{font-family:var(--ff-head);font-size:24px;font-weight:400;margin-bottom:8px}
+.svc p{color:var(--text-on-dark-soft);font-size:16px;line-height:1.7}
+
+@media (max-width:760px){
+  .dest__grid{grid-template-columns:1fr !important}
+  .svc-list{grid-template-columns:1fr}
+  .svc{grid-template-columns:52px 1fr}
+  .svc::before{font-size:32px}
+  .calc .searchcard{padding:26px 18px}
+}
